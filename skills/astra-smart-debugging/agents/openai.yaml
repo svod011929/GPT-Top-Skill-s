@@ -1,0 +1,4 @@
+interface:
+  display_name: "Astra Smart Debugging"
+  short_description: "Find root causes with targeted reproducible checks"
+  default_prompt: "Use $astra-smart-debugging to find root causes with targeted reproducible checks."

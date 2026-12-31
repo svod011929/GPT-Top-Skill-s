@@ -1,0 +1,4 @@
+interface:
+  display_name: "Astra Production Ready"
+  short_description: "Verify release readiness without unnecessary ceremony"
+  default_prompt: "Use $astra-production-ready to verify release readiness without unnecessary ceremony."

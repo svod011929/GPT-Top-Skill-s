@@ -1,0 +1,4 @@
+interface:
+  display_name: "Astra Documentation First"
+  short_description: "Ground unfamiliar APIs in version-specific sources"
+  default_prompt: "Use $astra-documentation-first to ground unfamiliar APIs in version-specific sources."

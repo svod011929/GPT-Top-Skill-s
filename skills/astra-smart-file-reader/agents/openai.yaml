@@ -1,0 +1,4 @@
+interface:
+  display_name: "Astra Smart File Reader"
+  short_description: "Find and read only relevant file sections"
+  default_prompt: "Use $astra-smart-file-reader to find and read only relevant file sections."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Astra Code Reviewer"
+  short_description: "Review changes for material bugs and regressions"
+  default_prompt: "Use $astra-code-reviewer to review changes for material bugs and regressions."

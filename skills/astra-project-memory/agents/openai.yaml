@@ -1,0 +1,4 @@
+interface:
+  display_name: "Astra Project Memory"
+  short_description: "Maintain separate durable project knowledge"
+  default_prompt: "Use $astra-project-memory to maintain separate durable project knowledge."

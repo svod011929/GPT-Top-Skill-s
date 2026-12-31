@@ -1,0 +1,4 @@
+interface:
+  display_name: "Astra Tool Optimizer"
+  short_description: "Reduce tool calls and noisy command output"
+  default_prompt: "Use $astra-tool-optimizer to reduce tool calls and noisy command output."

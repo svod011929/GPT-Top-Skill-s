@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="244" viewBox="0 0 1000 244" role="img" aria-labelledby="title">
+<title id="title">KodoDrive • Astra Optimization Pack — Контекст, память и проверка кода</title>
+<defs>
+ <linearGradient id="sky" x2="1" y2=".45"><stop stop-color="#020617"/><stop offset=".43" stop-color="#1e3a8a"/><stop offset=".74" stop-color="#6d28d9"/><stop offset="1" stop-color="#0891b2"/></linearGradient>
+ <linearGradient id="edge"><stop stop-color="#2563eb"/><stop offset=".54" stop-color="#7c3aed"/><stop offset="1" stop-color="#67e8f9"/></linearGradient>
+ <path id="spark" d="M0 -12 Q1 -1 11 0 Q1 1 0 12 Q-1 1 -11 0 Q-1 -1 0 -12"/>
+ <clipPath id="frame"><rect width="1000" height="244" rx="17"/></clipPath>
+</defs>
+<g clip-path="url(#frame)">
+ <path fill="url(#edge)" d="M0 0H1000V196 Q873 272 673 219 T279 211 Q138 255 0 193Z" opacity=".55"/>
+ <path fill="url(#sky)" d="M0 0H1000V182 Q887 263 660 209 T281 200 Q123 251 0 182Z"/>
+ <g stroke="#c4b5fd" fill="none" opacity=".25">
+ <path d="M-20 87Q64 238 249 196T652 191T1020 131"/><path d="M-20 106Q64 241 249 198T652 195T1020 147"/>
+ <path d="M-20 128Q64 244 249 201T652 199T1020 162"/>
+ </g>
+ <g fill="#a5f3fc"><use href="#spark" transform="translate(94 70) scale(1.35)"/><use href="#spark" transform="translate(877 112)"/>
+ <use href="#spark" transform="translate(924 60) scale(.65)"/><use href="#spark" transform="translate(158 148) scale(.55)"/>
+ <circle cx="172" cy="47" r="2"/><circle cx="64" cy="143" r="2"/><circle cx="822" cy="43" r="2"/><circle cx="935" cy="153" r="2"/></g>
+ <g text-anchor="middle" font-family="Segoe UI,Arial,sans-serif">
+ <text x="500" y="51" fill="#a5f3fc" font-size="17" font-weight="700" letter-spacing="5">KODODRIVE</text>
+ <text x="500" y="114" fill="#f0f9ff" font-weight="700" font-size="53" letter-spacing="-1.5">Astra Optimization Pack</text>
+ <text x="500" y="155" fill="#e0e7ff" font-size="21">Контекст  •  Память  •  Проверка кода</text>
+ </g>
+</g></svg>

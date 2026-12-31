@@ -1,0 +1,4 @@
+interface:
+  display_name: "Astra Session Recovery"
+  short_description: "Resume interrupted work from verified state"
+  default_prompt: "Use $astra-session-recovery to resume interrupted work from verified state."

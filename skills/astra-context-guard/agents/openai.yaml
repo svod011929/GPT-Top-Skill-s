@@ -1,0 +1,4 @@
+interface:
+  display_name: "Astra Context Guard"
+  short_description: "Prevent missing constraints and stale context conflicts"
+  default_prompt: "Use $astra-context-guard to prevent missing constraints and stale context conflicts."

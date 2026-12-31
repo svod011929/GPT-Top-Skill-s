@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="190" viewBox="0 0 900 190">
+<title>Пример сводки для продолжения работы над Telegram-ботом</title>
+<rect x="1" y="1" width="898" height="188" rx="15" fill="#0b1220" stroke="#30363d"/>
+<path d="M1 35 V16 Q1 1 16 1 H884 Q899 1 899 16 V35Z" fill="#161b22"/>
+<circle cx="27" cy="18" r="6" fill="#f85149"/><circle cx="48" cy="18" r="6" fill="#d29922"/><circle cx="69" cy="18" r="6" fill="#3fb950"/>
+<g font-family="DejaVu Sans Mono,monospace">
+<text x="450" y="23" text-anchor="middle" font-size="14" fill="#b1bac4">kodo@drive — handoff.md</text>
+<g font-size="18">
+<text x="26" y="69" fill="#e6edf3"><tspan fill="#c4b5fd">$ </tspan>cat handoff.md</text>
+<text x="26" y="101" fill="#67e8f9">Цель       <tspan fill="#e6edf3" x="182">Одна заявка на вывод на пользователя.</tspan></text>
+<text x="26" y="133" fill="#34d399">Проверено  <tspan fill="#e6edf3" x="182">Повторное нажатие не создаёт вторую заявку.</tspan></text>
+<text x="26" y="165" fill="#c4b5fd">Дальше     <tspan fill="#e6edf3" x="182">Проверить два одновременных запроса.</tspan></text>
+</g></g></svg>

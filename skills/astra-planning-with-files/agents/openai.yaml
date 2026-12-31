@@ -1,0 +1,4 @@
+interface:
+  display_name: "Astra Planning with Files"
+  short_description: "Track complex work in a compact durable plan"
+  default_prompt: "Use $astra-planning-with-files to track complex work in a compact durable plan."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Astra Persistent Memory"
+  short_description: "Retrieve relevant durable preferences and facts"
+  default_prompt: "Use $astra-persistent-memory to retrieve relevant durable preferences and facts."

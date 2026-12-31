@@ -1,0 +1,4 @@
+interface:
+  display_name: "Astra Anti-Hallucination"
+  short_description: "Check consequential claims against reliable evidence"
+  default_prompt: "Use $astra-anti-hallucination to check consequential claims against reliable evidence."

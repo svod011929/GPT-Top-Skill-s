@@ -1,0 +1,4 @@
+interface:
+  display_name: "Astra Token Optimizer"
+  short_description: "Reduce unnecessary context and rework"
+  default_prompt: "Use $astra-token-optimizer to reduce unnecessary context and rework."

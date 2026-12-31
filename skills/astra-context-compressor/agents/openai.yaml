@@ -1,0 +1,4 @@
+interface:
+  display_name: "Astra Context Compressor"
+  short_description: "Compact long conversations into a verified handoff"
+  default_prompt: "Use $astra-context-compressor to compact long conversations into a verified handoff."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Astra Adaptive Workflow"
+  short_description: "Match process depth to task risk and complexity"
+  default_prompt: "Use $astra-adaptive-workflow to match process depth to task risk and complexity."
