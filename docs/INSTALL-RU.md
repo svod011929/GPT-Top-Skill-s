@@ -1,6 +1,12 @@
-# Установка Astra Optimization Pack v1.0
+# Установка Astra Optimization Pack v2.0
 
-[Открыть каталог](https://github.com/svod011929/GPT-Top-Skill-s#catalog) · [Скачать весь набор](https://github.com/svod011929/GPT-Top-Skill-s/raw/refs/heads/main/downloads/Astra_Optimization_Pack_v1.0.zip) · [Примеры](https://github.com/svod011929/GPT-Top-Skill-s/blob/main/docs/EXAMPLES.md)
+[Открыть каталог](https://github.com/svod011929/GPT-Top-Skill-s#catalog) · [Скачать весь набор](https://github.com/svod011929/GPT-Top-Skill-s/raw/refs/heads/main/downloads/Astra_Optimization_Pack_v2.0.zip) · [Примеры](https://github.com/svod011929/GPT-Top-Skill-s/blob/main/docs/EXAMPLES.md)
+
+## Переход с v1.0
+
+В v2.0 сохранены имена всех навыков. Для обновления замени текст соответствующего навыка или его пакет. Команда первичной установки ниже пропускает существующие каталоги. Сделай копию собственных правок перед заменой. [Архив v1.0 для возврата](https://github.com/svod011929/GPT-Top-Skill-s/raw/refs/heads/main/downloads/Astra_Optimization_Pack_v1.0.zip).
+
+**С чего начать.** Для больших журналов попробуй Tool Optimizer, для кода — Smart File Reader. Чтобы ассистент мог выбирать фрагменты, предоставь доступ к файлам проекта через доступный инструмент. Если текст уже целиком вставлен в сообщение, он уже попал во вход. Для простых задач можно не выбирать дополнительные навыки.
 
 ## ChatGPT
 

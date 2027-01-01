@@ -1,0 +1,152 @@
+[
+  {
+    "number": 1,
+    "name": "astra-token-optimizer",
+    "title": "Token Optimizer",
+    "archive": "01-astra-token-optimizer.zip",
+    "words": 177,
+    "bytes": 1171,
+    "sha256": "9de96e93edb2c62dec3003e0faaa26776de4ce73c03076661426efbd8878a573",
+    "validation": "PASS"
+  },
+  {
+    "number": 2,
+    "name": "astra-context-compressor",
+    "title": "Context Compressor",
+    "archive": "02-astra-context-compressor.zip",
+    "words": 191,
+    "bytes": 1202,
+    "sha256": "45d4349c67d51d9f7460bdc77664c8708309f7ec5a5848f096d36e8fe06f9913",
+    "validation": "PASS"
+  },
+  {
+    "number": 3,
+    "name": "astra-smart-file-reader",
+    "title": "Smart File Reader",
+    "archive": "03-astra-smart-file-reader.zip",
+    "words": 185,
+    "bytes": 1171,
+    "sha256": "47d5f1ca7cb21e41c8af0aa724b68a05156cf5c64d2f0833055760eb2a60949e",
+    "validation": "PASS"
+  },
+  {
+    "number": 4,
+    "name": "astra-tool-optimizer",
+    "title": "Tool Optimizer",
+    "archive": "04-astra-tool-optimizer.zip",
+    "words": 173,
+    "bytes": 1127,
+    "sha256": "a4ea6c63a07bd392e7bfcf07b604f971bc21c33ee3f4d3d6da0e8f175967e1e9",
+    "validation": "PASS"
+  },
+  {
+    "number": 5,
+    "name": "astra-adaptive-workflow",
+    "title": "Adaptive Workflow",
+    "archive": "05-astra-adaptive-workflow.zip",
+    "words": 169,
+    "bytes": 1175,
+    "sha256": "48de0cffc754dd8023b0610ee86f63dea5953605abb0aa05f6fd9fa579e77f54",
+    "validation": "PASS"
+  },
+  {
+    "number": 6,
+    "name": "astra-persistent-memory",
+    "title": "Persistent Memory",
+    "archive": "06-astra-persistent-memory.zip",
+    "words": 175,
+    "bytes": 1114,
+    "sha256": "972c1e564431173b15aa23b7fef92e2cfebad31bf55cc4ead28bec9cb210490d",
+    "validation": "PASS"
+  },
+  {
+    "number": 7,
+    "name": "astra-session-recovery",
+    "title": "Session Recovery",
+    "archive": "07-astra-session-recovery.zip",
+    "words": 168,
+    "bytes": 1118,
+    "sha256": "cd9049de7055b6fe91d643638501599739cbc307d534cc2ff68580f9647a2984",
+    "validation": "PASS"
+  },
+  {
+    "number": 8,
+    "name": "astra-project-memory",
+    "title": "Project Memory",
+    "archive": "08-astra-project-memory.zip",
+    "words": 178,
+    "bytes": 1147,
+    "sha256": "c36095c27b28f729ed359c89aa28e355d7add3c28978df96b8bb2372ad90cfc9",
+    "validation": "PASS"
+  },
+  {
+    "number": 9,
+    "name": "astra-planning-with-files",
+    "title": "Planning with Files",
+    "archive": "09-astra-planning-with-files.zip",
+    "words": 185,
+    "bytes": 1130,
+    "sha256": "393b36e96ed062894d212957054b242a8f8c3862f6c02a77bbbfb43eaf4878ea",
+    "validation": "PASS"
+  },
+  {
+    "number": 10,
+    "name": "astra-context-guard",
+    "title": "Context Guard",
+    "archive": "10-astra-context-guard.zip",
+    "words": 176,
+    "bytes": 1110,
+    "sha256": "d73d2889d9530f55191c1d60036fc225b33186977547a8e0632b7df973677f00",
+    "validation": "PASS"
+  },
+  {
+    "number": 11,
+    "name": "astra-smart-debugging",
+    "title": "Smart Debugging",
+    "archive": "11-astra-smart-debugging.zip",
+    "words": 168,
+    "bytes": 1095,
+    "sha256": "15fae237861acb76e1b3a7ee6724c39a36e709993a91aece777e455fe5718d0b",
+    "validation": "PASS"
+  },
+  {
+    "number": 12,
+    "name": "astra-code-reviewer",
+    "title": "Code Reviewer",
+    "archive": "12-astra-code-reviewer.zip",
+    "words": 166,
+    "bytes": 1103,
+    "sha256": "57e2811341ba6c466f6650759e1b4c97139675f308894058fcecf72537544901",
+    "validation": "PASS"
+  },
+  {
+    "number": 13,
+    "name": "astra-documentation-first",
+    "title": "Documentation First",
+    "archive": "13-astra-documentation-first.zip",
+    "words": 168,
+    "bytes": 1140,
+    "sha256": "8b8ba0849f69e773625c3743aae812f907b02da7ca28be6440f78f713404e44f",
+    "validation": "PASS"
+  },
+  {
+    "number": 14,
+    "name": "astra-anti-hallucination",
+    "title": "Anti-Hallucination",
+    "archive": "14-astra-anti-hallucination.zip",
+    "words": 169,
+    "bytes": 1128,
+    "sha256": "58bbd0a96f72312084b3905d7191a1234f7730a7d66af631524209dfeb1b09d8",
+    "validation": "PASS"
+  },
+  {
+    "number": 15,
+    "name": "astra-production-ready",
+    "title": "Production Ready",
+    "archive": "15-astra-production-ready.zip",
+    "words": 164,
+    "bytes": 1142,
+    "sha256": "a1d985a13e6cd80616b9b6d4803b2d2689b33302f2f197e14a8a59b66132ff42",
+    "validation": "PASS"
+  }
+]

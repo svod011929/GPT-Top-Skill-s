@@ -33,11 +33,20 @@ def call(prompt, wd):
     items=[e['item'] for e in events if e['type']=='item.completed']
     assert items and all(i['type']=='agent_message' for i in items)
     return dict(usage=events[-1]['usage'],answer='\n'.join(i['text'] for i in items))
-def trial(case, active, wd):
+def instruction(slug,version):
+    base = HERE.parent.parent
+    if version == 2:
+        return (base/'skills'/('astra-'+slug)/'SKILL.md').read_text()
+    import zipfile
+    archive = next((base/'downloads'/'v1').glob('??-astra-'+slug+'.zip'))
+    with zipfile.ZipFile(archive) as z:
+        return z.read('astra-'+slug+'/SKILL.md').decode()
+
+def trial(case, active, wd, version=1):
     slug,question,*_=case
     prefix='Отвечай по-русски. Не используй внешние инструменты.\n'
     if active:
-        prefix+='Примени следующую инструкцию к задаче.\n'+(HERE.parent.parent/'skills'/('astra-'+slug)/'SKILL.md').read_text()+'\n'
+        prefix+='Примени следующую инструкцию к задаче.\n'+instruction(slug,version)+'\n'
     question=prefix+'Задача пользователя. '+question
     data=sources(slug)
     result={'case':slug,'active':active,'turns':[]}

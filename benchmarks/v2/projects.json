@@ -1,0 +1,29 @@
+[
+  {
+    "repo": "aiogram/aiogram",
+    "rev": "5071b9ba0c982d369ef000334b7c51434c8475b6",
+    "files": {
+      "aiogram/dispatcher/dispatcher.py": "bd10d77a217fdd6709ea085e65440e71499a3374",
+      "aiogram/dispatcher/event/telegram.py": "36b3843e7fa0251ac62e45dcd0d1f984a79729de",
+      "aiogram/dispatcher/router.py": "3e9249354cdba1bad403a1e9a977383984873b95"
+    }
+  },
+  {
+    "repo": "psf/requests",
+    "rev": "c184a0aa7339f34552864ca8adcd1b9b5191e9ea",
+    "files": {
+      "src/requests/sessions.py": "d11355be668b2dc03da02feb83c61ff24cc741f5",
+      "src/requests/models.py": "a594b8e95c0496cbad9137afd381623e2efc3b23",
+      "src/requests/utils.py": "de03fc913693ca82929d4da47c11363b371f52a3"
+    }
+  },
+  {
+    "repo": "pallets/flask",
+    "rev": "49943b5a94413a530761350f04e896f76e8d620e",
+    "files": {
+      "src/flask/app.py": "9b8b249ecc24550e22160df4054a581244883b22",
+      "src/flask/sansio/app.py": "4d9d4127a6ab6c07f78a0728c9f7fe02387508f3",
+      "src/flask/helpers.py": "5073bea8f819f8b6e8b2f036819b3cf2eed8094b"
+    }
+  }
+]
